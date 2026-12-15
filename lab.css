@@ -65,7 +65,8 @@ td small{margin-right:8px;font-size:12px}
 .edges button:disabled{cursor:default}
 footer{padding:24px 0 40px;font-size:14px}
 .load{margin:25vh auto;text-align:center}
-:focus-visible{outline:3px solid #4292d0;outline-offset:3px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #4292d0;outline-offset:3px}
+h1:focus{outline:none}
 @media(max-width:1050px){.grid{grid-template-columns:minmax(0,1fr) 300px}section,aside{padding:20px}.stats b{font-size:25px}.legend{gap:10px}.stats{align-items:flex-start}}
 @media(max-width:860px){.grid{grid-template-columns:1fr}.top{flex-wrap:wrap;padding-top:15px}nav{width:100%;order:3;justify-content:center}nav button{padding:6px 0 12px}.stamp{display:none}.intro{margin:23px 0 16px}.bar{flex-wrap:wrap}.stats small{font-size:12px}.stats em{display:block;margin:0}.stats b{font-size:21px}.legend{font-size:13px}h2,strong{font-size:18px}section,aside{padding:16px}.action{font-size:13px;padding:7px 9px}}
 @media(max-width:500px){.wrap{width:95%}.intro{padding-left:6px}.stats small{min-height:36px}.stats{gap:6px;margin:14px 0;padding:13px 0}.legend span:first-child{width:100%}.legend .green:before,.legend .orange:before{width:12px;margin-right:4px}.controls select{width:100%}strong{gap:6px}nav{gap:22px}.top .action{padding:6px}.bar{gap:7px}#plot{font-size:21px}}
