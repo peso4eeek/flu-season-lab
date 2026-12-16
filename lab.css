@@ -70,3 +70,29 @@ h1:focus{outline:none}
 @media(max-width:1050px){.grid{grid-template-columns:minmax(0,1fr) 300px}section,aside{padding:20px}.stats b{font-size:25px}.legend{gap:10px}.stats{align-items:flex-start}}
 @media(max-width:860px){.grid{grid-template-columns:1fr}.top{flex-wrap:wrap;padding-top:15px}nav{width:100%;order:3;justify-content:center}nav button{padding:6px 0 12px}.stamp{display:none}.intro{margin:23px 0 16px}.bar{flex-wrap:wrap}.stats small{font-size:12px}.stats em{display:block;margin:0}.stats b{font-size:21px}.legend{font-size:13px}h2,strong{font-size:18px}section,aside{padding:16px}.action{font-size:13px;padding:7px 9px}}
 @media(max-width:500px){.wrap{width:95%}.intro{padding-left:6px}.stats small{min-height:36px}.stats{gap:6px;margin:14px 0;padding:13px 0}.legend span:first-child{width:100%}.legend .green:before,.legend .orange:before{width:12px;margin-right:4px}.controls select{width:100%}strong{gap:6px}nav{gap:22px}.top .action{padding:6px}.bar{gap:7px}#plot{font-size:21px}}
+
+nav{gap:clamp(10px,1.8vw,25px);flex-wrap:wrap}
+.slices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px;margin:20px auto;text-align:center}
+.slices svg{max-width:355px;width:100%;margin:auto;display:block}
+.blueText,.redText{display:inline;font-size:inherit;letter-spacing:0;color:#1856bd}
+.redText{color:#c5383c}
+.outside,.warning{background:#fff0df;color:#8f3416}
+.warning{padding:16px;margin:12px auto;border-left:4px solid #bc4123;position:sticky;top:0;z-index:4}
+.parameters label{display:block;margin:15px 0}
+.parameters input:not([type=range]){padding:8px 9px;width:106px;max-width:100%;background:white;color:var(--ink);border:1px solid #adbfcd;border-radius:6px}
+.outside input:not([type=range]){border-color:#b43928}
+.choices,.polynomial{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0;align-items:center}
+.choices label{display:flex;align-items:center;font-size:14px;cursor:pointer;gap:3px}
+.setting{padding:16px 0;border-top:1px solid var(--line)}
+.functionList{max-height:490px;overflow:auto}
+.parameters .primary{max-width:380px}
+.parameters .matrix td,.parameters .matrix th{padding:3px;text-align:center}
+.matrix button{width:100%;min-width:36px;border-radius:4px;background:#f3f6f9;padding:5px;color:#607185}
+.matrix .gain{background:#d7f0ea;color:#006756}
+.matrix .loss{background:#ffe5da;color:#a43417}
+.matrix td:first-child,.matrix th:first-child{position:sticky;left:0;background:white;min-width:70px}
+.math{font:18px/1.65 Cambria,Georgia,serif;overflow-wrap:anywhere}
+.math + p{margin-top:16px}
+.table svg{width:100%;display:block}
+@media(max-width:1030px){.top{flex-wrap:wrap;padding-top:12px}nav{width:100%;order:3;justify-content:center;gap:6px 21px}nav button{padding:5px 0 9px}}
+@media(max-width:600px){.choices label{font-size:13px}.polynomial{gap:6px}.parameters input:not([type=range]){width:83px}.setting .bar{flex-wrap:wrap}.parameters .scroll table:not(.matrix) td:first-child{white-space:normal;min-width:125px}}
