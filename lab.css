@@ -93,6 +93,11 @@ nav{gap:clamp(10px,1.8vw,25px);flex-wrap:wrap}
 .matrix td:first-child,.matrix th:first-child{position:sticky;left:0;background:white;min-width:70px}
 .math{font:18px/1.65 Cambria,Georgia,serif;overflow-wrap:anywhere}
 .math + p{margin-top:16px}
+.flowKey{display:flex;flex-wrap:wrap;gap:6px 22px;margin:16px 0 8px}
+.flowKey b,.flowRow b{color:var(--sea)}
+.flowName{display:inline-block;width:245px;font:600 14px "Segoe UI",sans-serif;color:var(--muted)}
+.parameters .matrix td.flowRow{text-align:left;padding:7px;white-space:normal;min-width:170px;font-size:13px}
+@media(max-width:600px){.parameters .matrix td.flowRow{min-width:125px;font-size:12px}.flowName{display:block;margin-top:12px}}
 .table svg{width:100%;display:block}
 @media(max-width:1030px){.top{flex-wrap:wrap;padding-top:12px}nav{width:100%;order:3;justify-content:center;gap:6px 21px}nav button{padding:5px 0 9px}}
 @media(max-width:600px){.choices label{font-size:13px}.polynomial{gap:6px}.parameters input:not([type=range]){width:83px}.setting .bar{flex-wrap:wrap}.parameters .scroll table:not(.matrix) td:first-child{white-space:normal;min-width:125px}}
